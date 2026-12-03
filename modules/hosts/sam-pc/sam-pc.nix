@@ -82,6 +82,7 @@ in
             game-dev
             qbittorrent
             nnn
+            blender
           ];
           home.stateVersion = "26.05";
         };
