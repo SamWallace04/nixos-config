@@ -18,6 +18,9 @@
 
     lanzaboote.url = "github:nix-community/lanzaboote/v1.2.0";
     lanzaboote.inputs.nixpkgs.follows = "nixpkgs";
+
+    # Declarative Flatpak installs (services.flatpak.packages).
+    nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=v0.8.0";
   };
 
   # Every .nix file under ./modules is a flake-parts module and is imported automatically.

@@ -28,6 +28,7 @@ in
       nixos.nas
       nixos.docker
       nixos.qbittorrent
+      nixos.flatpak
       {
         networking.hostName = "sam-pc";
         # Match the value in the /etc/nixos/configuration.nix the installer generated.
