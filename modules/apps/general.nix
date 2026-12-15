@@ -15,6 +15,7 @@
         sublime4
         qalculate-qt
         feh
+        spotify
       ];
     };
 }

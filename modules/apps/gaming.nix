@@ -18,7 +18,10 @@
     in
     {
       home.packages = with pkgs; [
+        amethyst-mod-manager
         lutris
+        mangohud
+        prismlauncher
         wineWow64Packages.staging
         winetricks
       ];

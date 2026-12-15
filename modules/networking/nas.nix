@@ -43,6 +43,9 @@ in
           default = [
             "downloads"
             "media"
+            "Photos"
+            "Shows"
+            "Movies"
           ];
         };
         # Local user/group the mounted files appear to belong to.
